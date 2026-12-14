@@ -1,0 +1,10 @@
+From: Ritam Bose <ritam.bose@example.edu>
+To: Prof. S. Mitra <s.mitra@example.edu>
+Cc: Priya M <priya.m.2004@gmail.com>
+Date: Sat, 28 Nov 2026 10:30 IST
+Subject: Re: CS201 A3 - laptop crashed, need extension please
+
+Sir, FYI: I have granted Priya Mondal (CSE/22/021) an extension for Assignment 3 until Monday 30 Nov, 23:59 IST because of the laptop failure.
+
+Priya, please upload on the portal as usual. It will show "Late" on the portal; ignore that, we will apply the extension.
+Ritam

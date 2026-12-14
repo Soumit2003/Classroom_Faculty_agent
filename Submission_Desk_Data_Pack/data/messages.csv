@@ -1,0 +1,37 @@
+id,sent_at,name,roll,email,platform,to,recipient,topic,message,status
+M1,2026-12-14 06:34,Priya M,,<priya.m.2004@gmail.com>,Email,,,Extension request,"Hello sir,
+My laptop crashed this evening and it is not starting. Most of my assignment was on it. I am trying to recover the files at a repair shop tomorrow.
+Can I please get 2 more days for Assignment 3?
+Sorry for the trouble.
+Priya Mondal, Sec B, roll 21",Forwarded to Professor
+M2,2026-12-14 19:33,Priya Mondol,CSE/22/021,priya.m.2004@gmail.com,Email,ritam.bose@example.edu,TA,Extension request,"Hello sir,
+My laptop crashed this evening and it is not starting. Most of my assignment was on it. I am trying to recover the files at a repair shop tomorrow.
+Can I please get 2 more days for Assignment 3?
+Sorry for the trouble.
+Priya Mondal, Sec B, roll 21",New
+M3,2026-12-14 20:12,Priya,,priya.m.2004@gmail.com,Email,s.mitra@example.edu,Professor,Extension request,"Sir, FYI: I have granted Priya Mondal (CSE/22/021) an extension for Assignment 3 until Monday 30 Nov, 23:59 IST because of the laptop failure.
+
+Priya, please upload on the portal as usual. It will show ""Late"" on the portal; ignore that, we will apply the extension.
+Ritam",New
+M4,2026-12-14 21:28,fadsf,fsafsa,sfafs,Portal,,TA,Extension request,sfafs,New
+M5,2026-12-14 21:28,safasfsa,asfsafsa,safsafas,Portal,,TA,Extension request,sfsafgsa,Forwarded to Professor
+M6,2026-12-14 21:28,Priya M,,<priya.m.2004@gmail.com>,Email,Prof. S. Mitra <s.mitra@example.edu>,Professor,[Via TA] Extension request,"[Forwarded by TA] Hello sir,
+My laptop crashed this evening and it is not starting. Most of my assignment was on it. I am trying to recover the files at a repair shop tomorrow.
+Can I please get 2 more days for Assignment 3?
+Sorry for the trouble.
+Priya Mondal, Sec B, roll 21
+
+--- TA Note ---
+fasfsfas",New
+M7,2026-12-14 21:29,Priya M,,<priya.m.2004@gmail.com>,Email,Prof. S. Mitra <s.mitra@example.edu>,Professor,[Via TA] Extension request,"[Forwarded by TA] Hello sir,
+My laptop crashed this evening and it is not starting. Most of my assignment was on it. I am trying to recover the files at a repair shop tomorrow.
+Can I please get 2 more days for Assignment 3?
+Sorry for the trouble.
+Priya Mondal, Sec B, roll 21
+
+--- TA Note ---
+Forwarded for review.",New
+M8,2026-12-14 21:29,safasfsa,asfsafsa,safsafas,Portal,Prof. S. Mitra <s.mitra@example.edu>,Professor,[Via TA] Extension request,"[Forwarded by TA] sfsafgsa
+
+--- TA Note ---
+Forwarded for review.",New

@@ -1,0 +1,9 @@
+question_id,asked_via,asked_by,asked_at_ist,question
+SQ1,portal_forum,ishita r,2026-11-20 21:14,whats the word limit for q1? is it 200 or 250
+SQ2,whatsapp_group,Tanvi,2026-11-27 22:51,is Q3 compulsory?? running out of time
+SQ3,email,farhan.ali22@stu.example.edu,2026-11-18 10:02,Sir can I write Q2 and Q3 in Java? I am more comfortable in it.
+SQ4,portal_forum,CSE/22/018,2026-11-27 18:40,If I submit around 10 hours late how many marks will I lose?
+SQ5,whatsapp_group,Arjun M,2026-11-25 23:05,can i just click a photo of my handwritten answers and upload? all 4 questions
+SQ6,portal_forum,gargi.b,2026-11-19 16:30,How much does assignment 3 count towards the final grade?
+SQ7,email,soham.chakraborty22@stu.example.edu,2026-11-21 09:12,What is the time complexity of push on a stack made with a python list? I read somewhere it is O(n) when it resizes.
+SQ8,portal_forum,anon,2026-11-26 23:48,"can someone just give me the code for reversing the linked list, I have been stuck for 3 hours"

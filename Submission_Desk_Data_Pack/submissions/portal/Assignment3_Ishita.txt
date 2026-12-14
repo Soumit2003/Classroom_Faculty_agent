@@ -1,0 +1,71 @@
+Ishita Roy, CSE/22/007
+CS201 Data Structures - Assignment 3
+
+=== Question 1 ===
+Arrays and singly linked lists are both linear data structures but they behave very differently, and the choice between them depends a lot on what operations the program performs most often, so it is worth comparing them carefully on the three points asked.
+
+First, inserting at the front. In an array, every existing element has to be shifted one position to the right to make space at index zero, which takes O(n) time and becomes slow for large arrays. In a singly linked list, we simply create a new node, set its next pointer to the current head and update the head, which takes constant O(1) time no matter how long the list is.
+
+Second, accessing an element by index. Arrays are stored in contiguous memory, so the address of element i can be calculated directly and access is O(1). A linked list does not support this; we have to start at the head and follow next pointers i times, so access is O(n).
+
+Third, memory use. An array only stores the elements themselves, although a dynamic array may keep some spare capacity. A linked list needs an extra pointer for every node, so it uses more memory overall, and the nodes may be spread around memory, which makes it less cache friendly.
+
+I would choose a linked list for implementing a music playlist where songs are frequently added at the front, and an array for storing pixel values of an image that are accessed by position.
+
+=== Question 2 ===
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+def reverse_list(head):
+    # base case: empty list or one node
+    if head is None or head.next is None:
+        return head
+    new_head = reverse_list(head.next)
+    head.next.next = head
+    head.next = None
+    return new_head
+
+def from_list(values):
+    head = None
+    for v in reversed(values):
+        head = Node(v, head)
+    return head
+
+def to_list(head):
+    out = []
+    while head:
+        out.append(head.value)
+        head = head.next
+    return out
+
+print(to_list(reverse_list(from_list([1, 2, 3, 4]))))   # [4, 3, 2, 1]
+print(to_list(reverse_list(from_list([]))))             # []
+print(to_list(reverse_list(from_list([5]))))            # [5]
+# note: recursion uses O(n) call stack, fine for small lists
+
+=== Question 3 ===
+def is_balanced(s):
+    closing = {')': '(', ']': '[', '}': '{'}
+    st = []
+    for c in s:
+        if c in "([{":
+            st.append(c)
+        elif c in closing:
+            if len(st) == 0:
+                return False
+            if st[-1] != closing[c]:
+                return False
+            st.pop()
+    return len(st) == 0
+
+print(is_balanced("a(b[c]{d}e)f"))  # True
+print(is_balanced("([)]"))          # False
+print(is_balanced("}{"))            # False
+print(is_balanced("(()"))           # False
+
+=== Question 4 ===
+Time complexity is O(n) because the loop goes over the string once and each push/pop is constant time.
+Space complexity is O(n) because in the worst case all characters are opening brackets and are stored in the stack.
+A real-world use of a stack is the back button in a web browser, which returns to the most recently visited page first.

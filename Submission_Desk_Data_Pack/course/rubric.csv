@@ -1,0 +1,17 @@
+question,max_marks,band,marks_range,descriptor
+Q1,20,Excellent,17-20,"Correct on all three points (front insert, index access, memory) with one clear situation for each; within 200 words"
+Q1,20,Good,11-16,"Mostly correct; one point weak or missing, or situations vague"
+Q1,20,Partial,5-10,Some correct statements but at least one factual error (for example index access in a linked list is O(1))
+Q1,20,Poor,0-4,Missing or mostly incorrect
+Q1,20,Penalty,-3,Answer longer than 200 words (deduct once from Q1)
+Q2,30,Excellent,26-30,"Correct, in place (no new list or copied values), handles empty and single-node lists, two or more tests"
+Q2,30,Good,18-25,"Correct for normal lists but missing tests or an edge case, or not truly in place"
+Q2,30,Partial,8-17,Right idea but a bug that breaks the list or loops forever
+Q2,30,Poor,0-7,"Missing, does not run, or unrelated"
+Q3,30,Excellent,26-30,"Uses a stack; handles all three bracket types, wrong nesting like '([)]' and a closer on an empty stack; three or more tests incl. unbalanced"
+Q3,30,Good,18-25,Uses a stack and works on normal input; misses one edge case or the tests are thin
+Q3,30,Partial,8-17,"Works only for some cases, or counts brackets instead of using a stack (cap 15)"
+Q3,30,Poor,0-7,Missing or does not run
+Q4,20,Time,0-8,O(n) with a correct one-line justification
+Q4,20,Space,0-8,O(n) worst case for the stack with a correct justification (must match the student's own function)
+Q4,20,Use,0-4,"A real use of a stack (undo, browser back, call stack, expression evaluation)"

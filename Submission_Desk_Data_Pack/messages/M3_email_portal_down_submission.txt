@@ -1,0 +1,10 @@
+From: Rahul S <rahul.saha.2004@gmail.com>
+To: Prof. S. Mitra <s.mitra@example.edu>
+Date: Fri, 27 Nov 2026 23:41 IST
+Subject: Assgn3 submission 22CSE09
+Attachment: Assgn3_22CSE09.pdf (see submissions/email_attachments/)
+
+Respected sir,
+The portal is showing "Error 500" when I click upload, tried 3 times. So I am sending my assignment 3 by mail before the deadline.
+Regards
+Rahul

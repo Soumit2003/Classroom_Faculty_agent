@@ -1,0 +1,45 @@
+Name: Sneha Biswas   Roll: CSE/22/091
+Assignment 3
+
+=== Question 1 ===
+Array stores elements in continuous memory. Linked list stores in nodes.
+Access by index in linked list is also O(1) because each node knows where the next node is.
+Insert at front is O(1) in array also if we use insert(0, x) in python.
+Linked list takes less memory because it does not reserve extra space.
+I will use linked list always because it is more flexible.
+
+=== Question 2 ===
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+def reverse_list(head):
+    prev = None
+    curr = head
+    while curr != None:
+        curr.next = prev
+        prev = curr
+    return prev
+
+=== Question 3 ===
+def is_balanced(s):
+    stack = []
+    for ch in s:
+        if ch == "(":
+            stack.append(ch)
+        elif ch == ")":
+            if stack:
+                stack.pop()
+            else:
+                return False
+    return len(stack) == 0
+
+print(is_balanced("(())"))   # True
+print(is_balanced("(()"))    # False
+print(is_balanced("[)"))     # ?
+
+=== Question 4 ===
+Time complexity O(n^2) because we check every bracket with every other bracket.
+Space O(1).
+Stack is like a stack of books.
